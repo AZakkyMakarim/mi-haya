@@ -1,0 +1,18 @@
+{
+  "name": "@mi-haya/types",
+  "version": "0.0.1",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "echo \"No tests for types package\" && exit 0"
+  },
+  "devDependencies": {
+    "typescript": "*"
+  },
+  "dependencies": {
+    "zod": "^3.23.0"
+  }
+}

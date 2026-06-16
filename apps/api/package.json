@@ -1,0 +1,23 @@
+{
+  "name": "@mi-haya/api",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "@mi-haya/types": "workspace:*",
+    "fastify": "^4.28.0",
+    "@fastify/cors": "^9.0.0",
+    "@fastify/jwt": "^8.0.0",
+    "fastify-plugin": "^4.5.0"
+  },
+  "devDependencies": {
+    "typescript": "*",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0"
+  }
+}

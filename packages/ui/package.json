@@ -1,0 +1,23 @@
+{
+  "name": "@mi-haya/ui",
+  "version": "0.0.1",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "echo \"No tests for ui package\" && exit 0"
+  },
+  "dependencies": {
+    "@mi-haya/types": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "*",
+    "react": "^19.2.0",
+    "@types/react": "^19.0.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}

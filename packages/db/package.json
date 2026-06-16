@@ -1,0 +1,20 @@
+{
+  "name": "@mi-haya/db",
+  "version": "0.0.1",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "echo \"No tests for db package\" && exit 0"
+  },
+  "dependencies": {
+    "@mi-haya/types": "workspace:*",
+    "drizzle-orm": "^0.31.0"
+  },
+  "devDependencies": {
+    "typescript": "*",
+    "drizzle-kit": "^0.22.0"
+  }
+}

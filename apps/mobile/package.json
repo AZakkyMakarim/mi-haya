@@ -1,0 +1,23 @@
+{
+  "name": "@mi-haya/mobile",
+  "version": "0.0.1",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "dev": "expo start",
+    "build": "tsc --noEmit",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "@mi-haya/types": "workspace:*",
+    "@mi-haya/ui": "workspace:*",
+    "expo": "~56.0.0",
+    "expo-router": "~4.0.0",
+    "react": "19.0.0",
+    "react-native": "0.77.0"
+  },
+  "devDependencies": {
+    "typescript": "*",
+    "@types/react": "~19.0.0"
+  }
+}

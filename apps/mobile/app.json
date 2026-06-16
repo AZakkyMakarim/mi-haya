@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Mi-Haya",
+    "slug": "mi-haya",
+    "version": "1.0.0",
+    "scheme": "mi-haya",
+    "platforms": ["android"],
+    "sdkVersion": "56.0.0"
+  }
+}

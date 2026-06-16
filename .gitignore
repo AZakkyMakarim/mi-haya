@@ -5,3 +5,41 @@
 /_bmad
 /_bmad-output
 /docs
+
+## Environment
+.env
+.env.local
+.env.*.local
+
+## Dependencies
+node_modules/
+
+## Build outputs
+dist/
+build/
+.expo/
+*.tsbuildinfo
+
+## Turbo
+.turbo/
+
+## SQLite (local database)
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+## OS
+.DS_Store
+Thumbs.db
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+## Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
